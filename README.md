@@ -150,3 +150,7 @@ No hay paso de build. Despliega el contenido de la raíz tal cual.
 
 - La imagen Open Graph es un SVG (`og-image.svg`) para mantener el proyecto sin binarios pesados. Algunas redes sociales prefieren PNG/JPG para previews; si necesitas máxima compatibilidad social, genera una versión PNG de 1200×630 y actualiza las meta tags.
 - No se incluyen dependencias externas de runtime. La única carga externa opcional son las fuentes de Google Fonts.
+
+## Verificación E2E
+
+- Verificación E2E del flujo de Kira completada correctamente.
